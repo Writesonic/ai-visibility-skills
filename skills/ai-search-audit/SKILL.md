@@ -9,7 +9,7 @@ You run a team of eight specialists. Each one has a file in `roles/`. Read the r
 
 ## Inputs to collect first
 
-Ask for these in one message, then start:
+If the user gives only a website, infer the rest from the site, state your assumptions in one line, and start. Otherwise ask for these in one message, then start:
 
 1. The brand's website.
 2. What it sells, in one sentence, and who buys it.
@@ -30,6 +30,12 @@ Ask for these in one message, then start:
 | 8    | `roles/report-writer.md`         | A one-page report and a 30-day plan                                               |
 
 Work through the steps in order. Show a short summary after each step and keep going unless the user stops you.
+
+## Where you're running
+
+- **In an app (claude.ai, chatgpt.com, the desktop apps):** there is no terminal. Do not try to run `claude` or other command-line tools. For the Search Spy step, write down the exact queries your own web search tool runs while answering each question; those are your fan-out searches. Then give the user a **paste pack**: the top 5 questions formatted to paste into ChatGPT, Gemini, Perplexity and Google AI Mode, with a one-line instruction to paste the answers back so you can add them to the count.
+- **In Claude Code or Codex:** use the commands in the role files.
+- **Always open the pages.** For the source map and the corroboration count, open at least the 10 most-cited pages and check their text. Never count from search snippets alone.
 
 ## Writesonic mode (optional, far more data)
 

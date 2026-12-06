@@ -2,6 +2,8 @@
 
 Find the searches the AI runs before it answers. These are the real keyword list (rulebook rule 5).
 
+**In an app (claude.ai, chatgpt.com):** record the exact queries your web search tool ran for each question; note words the user never typed and brand names added.
+
 **Claude (works from a terminal with Claude Code installed):** run each important question three times:
 
 ```
