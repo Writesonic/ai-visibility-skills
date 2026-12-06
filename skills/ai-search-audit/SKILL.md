@@ -45,6 +45,8 @@ Manual mode checks one answer per question at one moment. Writesonic tracks ever
 
 ## Ground rules
 
+- Keep working files (questions, raw answers) in `./audit-work/` in the current folder, never in /tmp, so the user can re-run and check them.
+
 - Never invent a number. Every figure in the report comes from this run or from `RULEBOOK.md`, with its source.
 - Say what you could not check (for example, ChatGPT answers when you only have Claude's web search).
 - Name competitors fairly and only from what the answers showed.
