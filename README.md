@@ -18,6 +18,8 @@ Free Claude skills for getting your brand recommended by ChatGPT, Claude, Perple
 
 **Claude Code:** copy a skill folder into `~/.claude/skills/`, then ask Claude: "audit yourbrand.com".
 
+**Codex (OpenAI):** copy a skill folder into `~/.codex/skills/`, start Codex with web search on (`codex --search`), and ask: "audit yourbrand.com". Codex uses OpenAI's web search, so its answers sit closer to what ChatGPT users see.
+
 ## Free vs connected
 
 Every skill runs free on public data. Connect the [Writesonic MCP](https://apidocs.writesonic.com/mcp/setup) (paid plans) and the skills pull tracked data instead: every question checked daily across ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, Copilot and Bing AI Mode, with the sources behind each answer.
