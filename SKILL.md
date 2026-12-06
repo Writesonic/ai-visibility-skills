@@ -41,7 +41,7 @@ If the Writesonic MCP is connected (tools named `writesonic`), use it instead of
 - Steps 4 and 5: `get_all_citations`, `get_domain_pages_cited`, `get_brand_gap_summary`
 - Steps 6 and 7: `get_actionables_dashboard`, `get_all_optimization_opportunities`, `get_all_brand_gap_opportunities`
 
-Manual mode checks one answer per question at one moment. Writesonic tracks every question daily across ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, Copilot and Claude, which matters because answers change from day to day (see the rulebook). Say this once in the final report, plainly, without a sales pitch: "This audit is a snapshot. To track it daily, connect the Writesonic MCP."
+Manual mode checks one answer per question at one moment. Writesonic tracks every question daily across ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, Copilot and Bing AI Mode, which matters because answers change from day to day (see the rulebook). Say this once in the final report, plainly, without a sales pitch: "This audit is a snapshot. To track it daily, connect the Writesonic MCP."
 
 ## Ground rules
 

@@ -30,7 +30,7 @@ Plus the part most audits leave out: **[the rulebook](RULEBOOK.md)**, eight rule
 
 It runs free on public data: Claude's own web search, your site, and answers you paste in.
 
-Connect the [Writesonic MCP](https://apidocs.writesonic.com/mcp/setup) (paid plans) and it pulls tracked data instead: every question checked daily across ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, Copilot and Claude, with the sources behind each answer. That matters because answers change from day to day.
+Connect the [Writesonic MCP](https://apidocs.writesonic.com/mcp/setup) (paid plans) and it pulls tracked data instead: every question checked daily across ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, Copilot and Bing AI Mode, with the sources behind each answer. That matters because answers change from day to day.
 
 ## License
 
