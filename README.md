@@ -25,7 +25,7 @@ The first skill is **AI Search Audit**. Type `audit yourbrand.com` and give it a
 
 ## What it found for Bansi
 
-On 6 Dec 2026, I ran the audit on Bansi, my AI astrology side project. Claude named Bansi in 0 of 50 answers and mostly answered from memory.
+On 6 Dec 2026, I ran the audit on Bansi, my AI astrology side project. Claude named Bansi in 0 of 30 answers (20 buyer questions, the top 5 run three times) and mostly answered from memory.
 
 OpenAI's search named it in 5 of 18 answers and ranked it first twice. Same brand, same day, two very different answers.
 
