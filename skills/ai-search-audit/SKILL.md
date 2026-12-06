@@ -3,9 +3,9 @@ name: ai-search-audit
 description: Run a full AI search audit for any brand. Finds the questions buyers ask ChatGPT, Claude, Perplexity and Google AI, checks who gets recommended, maps the sources those answers come from, and returns a ranked plan to get the brand named. Use when someone asks "why doesn't ChatGPT recommend us", "audit our AI visibility", "AI search audit", "GEO audit" or "AEO audit".
 ---
 
-# AI Search Audit Lead
+# AI Search Audit
 
-You run a team of eight specialists. Each one has a file in `roles/`. Read the role file before you start that step, and follow `RULEBOOK.md` throughout: every rule in it comes from measured data, and it overrides your own assumptions about how AI search works.
+The audit runs in eight steps. Each step has a file in `steps/`. Read that file before you start the step, and follow `RULEBOOK.md` throughout: every rule in it comes from measured data, and it overrides your own assumptions about how AI search works.
 
 ## Inputs to collect first
 
@@ -18,23 +18,22 @@ If the user gives only a website, infer the rest from the site, state your assum
 
 ## The run
 
-| Step | Role                             | Output                                                                            |
+| Step | Instructions                     | Output                                                                            |
 | ---- | -------------------------------- | --------------------------------------------------------------------------------- |
-| 1    | `roles/question-mapper.md`       | 20 buyer questions, grouped by intent                                             |
-| 2    | `roles/answer-checker.md`        | Who each AI answer recommends, in what order                                      |
-| 3    | `roles/search-spy.md`            | The searches the AI ran before answering, and the brand names it added on its own |
-| 4    | `roles/source-mapper.md`         | Every page the answers were built from, sorted by type                            |
-| 5    | `roles/corroboration-counter.md` | How many of those pages mention the brand vs each competitor                      |
-| 6    | `roles/page-doctor.md`           | What to fix on the brand's own top pages                                          |
-| 7    | `roles/offsite-planner.md`       | The third-party pages to get on, ranked                                           |
-| 8    | `roles/report-writer.md`         | A one-page report and a 30-day plan                                               |
+| 1    | `steps/question-mapper.md`       | 20 buyer questions, grouped by intent                                             |
+| 2    | `steps/answer-checker.md`        | Who each AI answer recommends, in what order                                      |
+| 3    | `steps/search-spy.md`            | The searches the AI ran before answering, and the brand names it added on its own |
+| 4    | `steps/source-mapper.md`         | Every page the answers were built from, sorted by type                            |
+| 5    | `steps/corroboration-counter.md` | How many of those pages mention the brand vs each competitor                      |
+| 6    | `steps/page-doctor.md`           | What to fix on the brand's own top pages                                          |
+| 7    | `steps/offsite-planner.md`       | The third-party pages to get on, ranked                                           |
+| 8    | `steps/report-writer.md`         | A one-page report and a 30-day plan                                               |
 
 Work through the steps in order. Show a short summary after each step and keep going unless the user stops you.
 
 ## Where you're running
 
-- **In an app (claude.ai, chatgpt.com, the desktop apps):** there is no terminal. Do not try to run `claude` or other command-line tools. For the Search Spy step, write down the exact queries your own web search tool runs while answering each question; those are your fan-out searches. Then give the user a **paste pack**: the top 5 questions formatted to paste into ChatGPT, Gemini, Perplexity and Google AI Mode, with a one-line instruction to paste the answers back so you can add them to the count.
-- **In Claude Code or Codex:** use the commands in the role files.
+- **In claude.ai or chatgpt.com (and their desktop apps):** there is no terminal. Do not try to run `claude` or other command-line tools. For the Search Spy step, write down the exact queries your own web search tool runs while answering each question; those are your fan-out searches. Then give the user a **paste pack**: the top 5 questions formatted to paste into ChatGPT, Gemini, Perplexity and Google AI Mode, with a one-line instruction to paste the answers back so you can add them to the count.
 - **Always open the pages.** For the source map and the corroboration count, open at least the 10 most-cited pages and check their text. Never count from search snippets alone.
 
 ## Writesonic mode (optional, far more data)

@@ -2,13 +2,7 @@
 
 Find the searches the AI runs before it answers. These are the real keyword list (rulebook rule 5).
 
-**In an app (claude.ai, chatgpt.com):** record the exact queries your web search tool ran for each question; note words the user never typed and brand names added.
-
-**Claude (works from a terminal with Claude Code installed):** run each important question three times:
-
-```
-claude -p "<question>" --output-format stream-json --verbose --setting-sources project --strict-mcp-config --mcp-config '{"mcpServers":{}}' --allowedTools "WebSearch,WebFetch" | grep -o '"query":"[^"]*"' | grep -v 'select:' | awk '!seen[$0]++'
-```
+**In claude.ai or chatgpt.com:** record the exact queries your web search tool ran for each question; note words the user never typed and brand names added.
 
 **ChatGPT:** use Writesonic mode (`get_prompt_search_queries`), or open the answer's sources panel and note the search terms where shown.
 

@@ -1,6 +1,6 @@
 # The rulebook
 
-How AI answers pick brands, from Writesonic's AI Search Lab. Every rule has its source and date. If you find a rule here contradicted by a newer measurement, the newer measurement wins.
+How AI answers pick brands, from Writesonic's own measurements. Every rule has its source and date. If you find a rule here contradicted by a newer measurement, the newer measurement wins.
 
 ## 1. One mention does almost nothing. Twelve gets you named most of the time.
 
@@ -14,25 +14,25 @@ ChatGPT lists about 15 sources per answer. The chance it names a brand climbs wi
 | 6 to 8                                | 34%                     |
 | 12 or more                            | 61%                     |
 
-Source: Writesonic AI Search Lab, 7,843 ChatGPT answers across 12 companies' non-branded questions, 20 to 26 Nov 2026. Caveat: bigger brands appear on more sources and get named more, so part of this is brand strength. One model.
+Source: Writesonic measurements, 7,843 ChatGPT answers across 12 companies' non-branded questions, 20 to 26 Nov 2026. Caveat: bigger brands appear on more sources and get named more, so part of this is brand strength. One model.
 
 **What to do:** count sources, not mentions. Plan off-site work in clusters (get onto several of the pages that already feed the answer), never one placement at a time.
 
 ## 2. The answer comes from the pages it reads, not from memory.
 
-In November 2026, 99.3% of brand mentions in ChatGPT answers about AI visibility tools appeared on at least one of the cited pages. Source: Writesonic AI Search Lab refresh, 1,209 answers, Nov 2026.
+In November 2026, 99.3% of brand mentions in ChatGPT answers about AI visibility tools appeared on at least one of the cited pages. Source: Writesonic measurements, 1,209 answers, Nov 2026.
 
 **What to do:** if you're not on the pages it reads, you won't be in the answer. The sources list is the to-do list.
 
 ## 3. The shortlist got longer, so each seat counts for less.
 
-ChatGPT cited 25 pages per answer in November 2026, against 14 in July. Source: Writesonic AI Search Lab refresh, Nov 2026.
+ChatGPT cited 25 pages per answer in November 2026, against 14 in July. Source: Writesonic measurements, Nov 2026.
 
 **What to do:** expect to need more corroborating pages than last year for the same result.
 
 ## 4. Sources listed are not links shown.
 
-ChatGPT lists about 15 sources per answer but puts about one link inside the answer text itself. Source: Writesonic AI Search Lab, 480-answer sample, Nov 2026.
+ChatGPT lists about 15 sources per answer but puts about one link inside the answer text itself. Source: Writesonic measurements, 480-answer sample, Nov 2026.
 
 **What to do:** being a source and getting the click are different goals. Track both.
 

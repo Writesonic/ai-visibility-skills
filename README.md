@@ -1,107 +1,91 @@
+![AI Visibility Skills](assets/cover.png)
+
 # AI Visibility Skills
 
-Free skills that audit how ChatGPT, Claude, Perplexity and Google AI see your brand. GEO, AEO and AI SEO, built by Writesonic.
+Free skills for ChatGPT and Claude that show how AI answers see your brand, and what to fix.
 
-![AI Search Audit walkthrough](assets/walkthrough.gif)
+## Why we made it
 
-The first skill is **AI Search Audit**. Type `audit yourbrand.com` and give it about 3 to 10 minutes.
+Buyers ask ChatGPT and Claude which tool to buy. Most teams don't know if they get named, or why a competitor gets picked instead. This skill checks it in 3 to 10 minutes, free, inside the app you already use.
 
-## The team
+## The first skill: AI Search Audit
 
-![The team](assets/team.png)
+Paste one line into your chat.
 
-| Specialist | What they do |
-| --- | --- |
-| Question Mapper | Finds 20 questions buyers ask AI. |
-| Answer Checker | Lists who each answer recommends, in order. |
-| Search Spy | Finds the searches the AI runs before answering, including brand names it adds on its own. |
-| Source Mapper | Lists every page the answers came from. |
-| Corroboration Counter | Counts how many of those pages mention you and how many mention each competitor. |
-| Page Doctor | Checks crawler access, the first 60 words, and missing wording on your top pages. |
-| Offsite Planner | Ranks the third-party pages to get onto and explains how to get mentioned. |
-| Report Writer | Writes a one-page report and a 30-day plan. |
+`Run an AI visibility audit for yourbrand.com`
 
-![The report](assets/report.png)
+It runs in one conversation and does three things.
 
-## What it found for Bansi
+1. Writes 20 questions your buyers ask AI, then checks who each answer recommends, in what order, and which searches it ran first.
+2. Maps every page those answers draw from and counts how many mention you versus each competitor. It also checks whether crawlers can read your top pages and what their first lines say.
+3. Ranks the third-party pages to get onto, then writes a one-page report and a 30-day plan.
 
-On 6 Dec 2026, I ran the audit on Bansi, my AI astrology side project. Claude named Bansi in 0 of 30 answers (20 buyer questions, the top 5 run three times) and mostly answered from memory.
+## What it found for Typeform
 
-OpenAI's search named it in 5 of 18 answers and ranked it first twice. Same brand, same day, two very different answers.
+We ran the audit on Typeform, a well-known form builder, on 7 Dec 2026. We don't work with Typeform.
 
-![Two engines, two answers](assets/bansi-two-engines.png)
+In ChatGPT Work, Typeform made the shortlist in 10 of 20 buyer answers. It was strongest for branded, conversational forms. It was weakest when buyers asked about a workflow, like HubSpot lead qualification, Airtable intake, or Shopify quizzes.
 
-The audit also found an unfilled placeholder in `llms.txt`, three horoscope URLs returning 404, and a press release that called a live product "planned".
+One roundup ChatGPT read described Typeform as Zapier-only. Typeform documents a direct Airtable integration.
+
+Claude also put Typeform on the shortlist in 10 of 20 answers, and in the top three for 6. Jotform was named in 14. Typeform dropped out on questions it should own. Its homepage claims double the completion rate of traditional forms, but Claude built its answer on survey completion rates from HubSpot, Qualtrics and SurveyMonkey pages, and none of them mention Typeform.
+
+The two engines missed Typeform in different places, so we'd run it in both.
+
+![ChatGPT's audit of Typeform](assets/typeform-chatgpt.png)
+
+![Claude's audit of Typeform](assets/typeform-claude.png)
 
 ## Install
 
-I'd run it in ChatGPT Work mode or Claude Cowork with web search on and thinking set to Medium or higher.
-
 ### ChatGPT
 
-1. Download `ai-search-audit.zip` from [Releases](https://github.com/Writesonic/ai-visibility-skills/releases).
-2. In ChatGPT, go to **Skills → Add → Upload from your computer** and choose the ZIP.
-3. In Work mode, type `audit yourbrand.com`.
+1. Download `ai-search-audit.zip` from [Releases](https://github.com/Writesonic/ai-visibility-skills/releases/latest).
+2. Open [chatgpt.com/skills](https://chatgpt.com/skills), click **Add**, then **Upload from your computer**, and pick the zip.
+3. Switch to **Work** at the top and type `Run an AI visibility audit for yourbrand.com`.
 
-Admins on Team or Enterprise may need to allow skill uploads.
+![Installing in ChatGPT](assets/install-chatgpt.gif)
 
-![Install in ChatGPT](assets/chatgpt-install.png)
+On Business or Enterprise plans, an admin may need to allow skill uploads.
 
-![Running the audit in ChatGPT Work](assets/chatgpt-run.png)
+### Claude
 
-### Claude on the web, desktop, or Cowork
+1. Download the same zip from Releases.
+2. In [claude.ai](https://claude.ai), open **Settings**, then **Capabilities**, and turn on **Create and edit files**.
+3. Open **Plugins**, click **Add**, then **Upload plugin**. Pick the zip and click **Upload**.
+4. Start a new chat and type `Run an AI visibility audit for yourbrand.com`.
 
-1. In **Settings → Capabilities**, turn on **Create and edit files** to enable code execution.
-2. Go to **Plugins** or **Customize → Skills**, choose **Add → Upload**, and select `ai-search-audit.zip`.
-3. Type `audit yourbrand.com`.
+![Installing in Claude](assets/install-claude.gif)
 
-The skill works on Claude Free. Cowork needs a paid plan.
+To update later, open the plugin, click the three dots, then **Upload new version**.
 
-### Claude Code and Codex
+Use ChatGPT Work or Claude Cowork with web search on and thinking set to Medium or higher. The skill works on Claude's free plan; Cowork needs a paid one.
 
-- **Claude Code**: Copy `skills/ai-search-audit` into `~/.claude/skills/`.
-- **Codex**: Copy `skills/ai-search-audit` into `~/.codex/skills/` and start with `codex --search`.
+## Free, or connected to Writesonic
 
-Then type `audit yourbrand.com`.
+The free version is a snapshot from one app. Writesonic runs the same questions every day in ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity and Copilot, shows the searches ChatGPT runs before answering, and keeps the history. [Connect Writesonic](https://writesonic.com/mcp?utm_source=github&utm_medium=readme&utm_campaign=ai-visibility-skills) to track it.
 
-## Free vs. connected
+## What it won't do
 
-| What you get | Free | With Writesonic MCP |
-| --- | :---: | :---: |
-| 20 buyer questions | ✅ | ✅ |
-| Answers from the AI you run it in | ✅ | ✅ |
-| Daily tracking of answers from ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, and Copilot | ❌ | ✅ |
-| Fan-out searches for ChatGPT | ❌ | ✅ |
-| History and trends | ❌ | ✅ |
-| Action Center recommendations | ❌ | ✅ |
+The audit checks one moment, and answers change daily. It reads answers in the app you run it in, then gives you the top 5 questions to paste into the others. It won't change your site for you.
 
-[Connect Writesonic MCP](https://writesonic.com/mcp?utm_source=github&utm_medium=readme&utm_campaign=ai-visibility-skills)
+## Why it works this way
 
-## Limits
+The skill follows a rulebook based on what we measured. Across 7,843 ChatGPT answers in November 2026, a brand was named 7.5% of the time when one source mentioned it, and 61% when 12 or more did. Bigger brands get named more anyway, so read that as a correlation.
 
-The free audit runs one pass at one moment, with no schedule or history. If you run it in Claude, you get a paste pack to run separately in ChatGPT and Google AI.
+[Read the rulebook](skills/ai-search-audit/RULEBOOK.md)
 
-You publish the fixes yourself.
+## Next skills
 
-## The rulebook
-
-In Nov 2026, we looked at 7,843 ChatGPT answers across 12 companies. ChatGPT named a brand 7.5% of the time when one listed source mentioned it and 61% of the time when 12 or more listed sources mentioned it.
-
-Bigger brands appear on more sources. [Read the 8 rules from Writesonic's AI Search Lab](skills/ai-search-audit/RULEBOOK.md).
-
-## Coming soon
-
-We'll release one skill a week.
+One a week.
 
 - Citation Gap Finder
-- Search Spy (standalone)
 - Reddit and YouTube Source Finder
 - AI Crawler Check
 - AI Answer Page Brief
-- ChatGPT Ads Spy
 
-## License
+MIT license.
 
-MIT. [Built by Writesonic](https://writesonic.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-visibility-skills).
+Made by [Writesonic](https://writesonic.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-visibility-skills).
 
-Share feedback in [GitHub Issues](https://github.com/Writesonic/ai-visibility-skills/issues).
+Leave feedback in [GitHub Issues](https://github.com/Writesonic/ai-visibility-skills/issues).
