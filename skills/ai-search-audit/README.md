@@ -1,4 +1,4 @@
-# AI Search Audit: a free team of 8 AI search specialists for Claude
+# AI Search Audit: a free team of 8 AI search specialists for ChatGPT and Claude
 
 Ask it one thing, "audit [your website]", and it runs a full AI search audit: which questions your buyers ask ChatGPT, Claude, Perplexity and Google AI, who gets recommended instead of you, which pages those answers are built from, and a ranked 30-day plan to get named.
 
@@ -22,9 +22,7 @@ Plus the part most audits leave out: **[the rulebook](RULEBOOK.md)**, eight rule
 
 ## Install
 
-**Claude Code:** copy this folder into `~/.claude/skills/ai-search-audit/`, then ask Claude: "audit example.com".
-
-**Claude.ai:** create a Project, add every file in this folder to the project knowledge, and start a chat with "audit example.com". Turn on web search.
+See the [main README](../../README.md#install) for ChatGPT, Claude, Claude Code and Codex steps. Best results: ChatGPT Work or Claude Cowork, web search on, thinking Medium or higher.
 
 ## Free vs connected
 
