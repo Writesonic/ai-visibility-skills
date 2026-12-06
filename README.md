@@ -1,37 +1,27 @@
-# AI Search Audit: a free team of 8 AI search specialists for Claude
+# AI Search Skills by Writesonic
 
-Ask it one thing, "audit [your website]", and it runs a full AI search audit: which questions your buyers ask ChatGPT, Claude, Perplexity and Google AI, who gets recommended instead of you, which pages those answers are built from, and a ranked 30-day plan to get named.
+Free Claude skills for getting your brand recommended by ChatGPT, Claude, Perplexity and Google AI. Each one is a team of specialists that does a real job end to end, and each follows a rulebook built from what we measure in our AI Search Lab.
 
-Built by the Writesonic team from what we measure in our AI Search Lab. We use the same rulebook in our own work.
-
-## The team
-
-| Role                  | What it does                                                                                        |
-| --------------------- | --------------------------------------------------------------------------------------------------- |
-| Audit Lead            | Runs the audit end to end and keeps every specialist on the rulebook                                |
-| Question Mapper       | Writes the 20 questions your buyers actually ask an AI assistant                                    |
-| Answer Checker        | Records who each answer recommends, and in what order                                               |
-| Search Spy            | Shows the searches the AI runs before it answers, including the competitor names it adds on its own |
-| Source Mapper         | Lists every page the answers were built from                                                        |
-| Corroboration Counter | Counts how many of those pages mention you vs each competitor                                       |
-| Page Doctor           | Tells you exactly what to fix on your own top pages                                                 |
-| Offsite Planner       | Ranks the third-party pages to get onto, and how                                                    |
-| Report Writer         | Turns it into a one-page report and a 30-day plan                                                   |
-
-Plus the part most audits leave out: **[the rulebook](RULEBOOK.md)**, eight rules from our own measurements of how AI answers pick brands (for example, one source mentioning you gets you named about 7.5% of the time; twelve or more, about 61%).
+| Skill                                     | What it does                                                                                                             | Status      |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ----------- |
+| [AI Search Audit](skills/ai-search-audit) | Audits any brand: the questions buyers ask, who gets recommended, the pages behind each answer, and a ranked 30-day plan | Live        |
+| Citation Gap Finder                       | The pages AI cites for your category that mention competitors but not you                                                | Coming soon |
+| Search Spy                                | The searches AI runs before it answers, and the brand names it adds on its own                                           | Coming soon |
+| Reddit and YouTube Source Finder          | The threads and videos AI cites in your category, and how to show up in them                                             | Coming soon |
+| AI Crawler Check                          | Whether ChatGPT, Claude, Perplexity and Google can fetch your pages                                                      | Coming soon |
+| AI Answer Page Brief                      | A brief for a page built to be cited                                                                                     | Coming soon |
+| ChatGPT Ads Spy                           | Your competitors' ChatGPT ads, from the free Writesonic AI Ads Library                                                   | Coming soon |
 
 ## Install
 
-**Claude Code:** copy this folder into `~/.claude/skills/ai-search-audit/`, then ask Claude: "audit example.com".
+**Claude.ai (easiest):** download the skill's `.zip` from Releases, then in Claude go to Settings, Capabilities, Skills, and upload it. Start a chat with web search on and type "audit yourbrand.com".
 
-**Claude.ai:** create a Project, add every file in this folder to the project knowledge, and start a chat with "audit example.com". Turn on web search.
+**Claude Code:** copy a skill folder into `~/.claude/skills/`, then ask Claude: "audit yourbrand.com".
 
 ## Free vs connected
 
-It runs free on public data: Claude's own web search, your site, and answers you paste in.
-
-Connect the [Writesonic MCP](https://apidocs.writesonic.com/mcp/setup) (paid plans) and it pulls tracked data instead: every question checked daily across ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, Copilot and Bing AI Mode, with the sources behind each answer. That matters because answers change from day to day.
+Every skill runs free on public data. Connect the [Writesonic MCP](https://apidocs.writesonic.com/mcp/setup) (paid plans) and the skills pull tracked data instead: every question checked daily across ChatGPT, Google AI Overviews, AI Mode, Gemini, Perplexity, Copilot and Bing AI Mode, with the sources behind each answer.
 
 ## License
 
-MIT. Use it, change it, run it for clients.
+MIT. Use them, change them, run them for clients.
